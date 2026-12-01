@@ -2,4 +2,4 @@
 # https://github.com/tonylofgren/aurora-smart-home
 
 -r requirements_test.txt
-ruff==0.17.4
+ruff==0.17.6
