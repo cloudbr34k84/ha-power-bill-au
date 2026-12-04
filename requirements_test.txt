@@ -4,4 +4,4 @@
 # Official Home Assistant test fixtures; requires Python 3.14.2 or newer.
 # This release also pins Home Assistant and its test dependencies.
 pytest-homeassistant==2026.11.3
-coverage==7.13.4
+coverage==7.18.0
