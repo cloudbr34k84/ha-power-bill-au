@@ -5,3 +5,8 @@
 # This release also pins Home Assistant and its test dependencies.
 pytest-homeassistant==2026.11.3
 coverage==7.18.0
+
+# Preserve compatibility with the HA test fixture
+# that mocks habluetooth.util.recover_adapter.
+# Review when upgrading pytest-homeassistant.
+habluetooth==8.1.2
