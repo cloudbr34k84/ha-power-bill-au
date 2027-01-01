@@ -9,4 +9,4 @@ coverage==7.18.0
 # Preserve compatibility with the HA test fixture
 # that mocks habluetooth.util.recover_adapter.
 # Review when upgrading pytest-homeassistant.
-habluetooth==8.1.2
+habluetooth==10.0.1
